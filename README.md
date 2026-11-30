@@ -2,7 +2,7 @@
 
 > **PipeWire native 7.1 Virtual Surround & Binaural HRTF Convolver for Linux (Wayland & X11).**
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MPL 2.0](https://img.shields.io/badge/License-MPL_2.0-brightgreen.svg)](https://opensource.org/licenses/MPL-2.0)
 [![Platform](https://img.shields.io/badge/Platform-Linux%20%28Wayland%20%26%20X11%29-blue.svg)](https://kernel.org)
 [![Audio](https://img.shields.io/badge/Audio-PipeWire%20Native%20RT-green.svg)](https://pipewire.org)
 [![HRTF](https://img.shields.io/badge/HRTF-7.1%20HeSuVi%20%26%20OpenAL-orange.svg)](https://airvs.github.io/HeSuVi)
@@ -188,7 +188,7 @@ spatialwire import /path/to/custom_hrtf.wav
 
 ## 📜 License
 
-* **Code:** Licensed under the [MIT License](LICENSE). Copyright © 2026 Sascha (Saschlik).
+* **Code:** Licensed under the [Mozilla Public License 2.0 (MPL-2.0)](LICENSE). Copyright © 2026 Sascha (Saschlik).
 * **Audio Assets:** Licensed under Apache-2.0 (SADIE II / University of York) / LGPL-2.0+ (OpenAL Soft) / CC0-1.0 (Spatial Test Audio) / MIT Media Lab Attribution. Copyleft `CC BY-SA` datasets (e.g. TH Köln) and viral `GPL` code are strictly excluded. See [AUDIO_LICENSES.md](AUDIO_LICENSES.md) for details.
 
 
